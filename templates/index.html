@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Image Processor</title>
+</head>
+<body>
+    <h2>Dynamic Image Processor</h2>
+    <form action="/process" method="post" enctype="multipart/form-data">
+        <label>Choose Image:</label>
+        <input type="file" name="file" required><br><br>
+
+        <label>Select Operation:</label>
+        <select name="operation">
+            <option value="grayscale">Grayscale</option>
+            <option value="blur">Blur</option>
+            <option value="edges">Edge Detection</option>
+            <option value="invert">Invert Colors</option>
+        </select><br><br>
+
+        <label>Intensity (for Blur):</label>
+        <input type="number" name="intensity" value="5" min="1" max="51" step="2">
+        <small>(Must be odd number)</small><br><br>
+
+        <button type="submit">Process & Download</button>
+    </form>
+</body>
+</html>
